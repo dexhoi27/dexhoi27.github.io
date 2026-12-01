@@ -365,6 +365,13 @@ figure {
     border: 1px solid var(--line);
     color: var(--muted);
 }
+a.resource-status {
+    color: var(--accent);
+}
+a.resource-status:hover {
+    color: var(--accent-hover);
+    border-color: currentColor;
+}
 .resource-status small {
     font-size: 10px;
     background: var(--surface);
